@@ -1,11 +1,11 @@
 name: Bug report
-description: Something in CH Rovers is broken or not working as described.
+description: "Something in CH: Rover is broken or not working as described."
 labels: ["bug"]
 body:
   - type: dropdown
     id: version
     attributes:
-      label: Which version of CH Rovers?
+      label: "Which version of CH: Rover?"
       description: The Minecraft version and mod loader you play it on.
       options:
         - Forge 1.20.1
@@ -14,8 +14,8 @@ body:
   - type: input
     id: mod_version
     attributes:
-      label: Exact CH Rovers version
-      description: The full jar file name, e.g. ch-rovers-0.1.0+1.20.1.jar
+      label: "Exact CH: Rover version"
+      description: The full jar file name, e.g. ch-rover-0.1.0+1.20.1.jar
     validations:
       required: true
   - type: input

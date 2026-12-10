@@ -1,11 +1,11 @@
 name: Suggestion
-description: An idea for CH Rovers.
+description: "An idea for CH: Rover."
 labels: ["suggestion"]
 body:
   - type: dropdown
     id: version
     attributes:
-      label: Which version of CH Rovers?
+      label: "Which version of CH: Rover?"
       description: The Minecraft version and mod loader you play it on.
       options:
         - Forge 1.20.1
